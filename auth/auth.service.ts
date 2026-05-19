@@ -4,8 +4,8 @@ import bcrypt from "bcrypt";
 import { eq } from 'drizzle-orm';
 
 
-import type { LoginBody, registerBody } from './auth.controller';
-import { roleEnum, users } from 'src/db/schema';
+import type { LoginBody, registerBody } from './auth.controller.js';
+import { roleEnum, users } from '../src/db/schema.js';
 import { use } from 'passport';
 
 

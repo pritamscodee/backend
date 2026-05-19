@@ -1,17 +1,21 @@
 import { Module } from '@nestjs/common';
-import { AppController } from './app.controller';
-import { AppService } from './app.service';
+import { AppController } from './app.controller.js';
+import { AppService } from './app.service.js';
 
-import { AuthModule } from 'auth/auth.module';
+import { AuthModule } from '../auth/auth.module.js';
 import { ConfigModule } from '@nestjs/config';
-import { DbModule } from './db/db.module';
-import { InventoryController } from './inventory/inventory.controller';
-import { InventoryService } from './inventory/inventory.service';
-import { InventoryModule } from './inventory/inventory.module';
-
+import { DbModule } from './db/db.module.js';
+import { InventoryModule } from './inventory/inventory.module.js';
+import { ProductsModule } from './products/products.module.js';
 
 @Module({
-  imports: [ConfigModule.forRoot({ isGlobal: true }),DbModule,AuthModule, InventoryModule],
+  imports: [
+    ConfigModule.forRoot({ isGlobal: true }),
+    DbModule,
+    AuthModule,
+    InventoryModule,
+    ProductsModule,
+  ],
   controllers: [AppController],
   providers: [AppService],
 })

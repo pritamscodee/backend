@@ -1,0 +1,15 @@
+{
+  "seller_id": "1",
+  "inventory_id": "d3d3d08f-32d6-4d87-9f3d-664c821df81e",
+  "name": "Burgerhub",
+  "stock": 10,
+  "img_url": "https://example.com.jpeg",
+  "category_type": "S",
+  "price": "99.99",
+  "ingredients": [
+    { "name": "bread", "quantity": "2 slices" },
+    { "name": "patty", "quantity": "1 piece" },
+    { "name": "cheese", "quantity": "1 slice" }
+  ],
+  "volume": "250g"
+}
